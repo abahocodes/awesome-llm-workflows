@@ -70,6 +70,7 @@ Maintained by the team behind [LLMGraph](https://llmgraph.ai/?utm_source=github&
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation metrics purpose-built for RAG pipelines.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-testing framework for LLM outputs.
 - [Helicone](https://github.com/Helicone/helicone) - Proxy-based LLM observability and cost tracking.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares step-level observations across n8n missions and reports changes in recorded token counts.
 
 ## Serving & Inference
 
